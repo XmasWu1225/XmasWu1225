@@ -55,7 +55,7 @@
 
 ### 📫 保持联系 (Connect)
 <p align="left">
-<a href="mailto:your_email@example.com" target="blank"><img src="https://img.shields.io/badge/Email-Contact-00d4ff?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="mailto:xmaswu1225@gmail.com" target="blank"><img src="https://img.shields.io/badge/Email-Contact-00d4ff?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 <a href="https://blog.csdn.net/weixin_46802765" target="blank"><img src="https://img.shields.io/badge/CSDN-weixin__46802765-orange?style=for-the-badge" /></a>
 </p>
 
