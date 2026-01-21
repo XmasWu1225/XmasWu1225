@@ -1,45 +1,64 @@
-# 👋 Hi, I'm XmasWu1225 | AI Algorithm Engineer
+# 👋 Hi, I'm XmasWu1225 | AI Algorithm Engineer 🤖
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/SAWARATSUKI/ServiceLogos/main/GitHub/GitHub.png" width="200" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=200&section=header&text=XmasWu1225&fontSize=90" />
 </p>
 
-### 👨‍💻 About Me
-- 🤖 **AI/ML Enthusiast**: Deep Learning, LLM Fine-tuning & Deployment.
-- 🛠️ **Current Project**: [DeepSeek-R1-Local-Toolkit](https://github.com/XmasWu1225/DeepSeek-R1-Local-Toolkit)
-- 🎓 **Focus**: Transformers, RAG, and High-Performance Inference.
-- ✍️ **Sharing**: Writing about AI engineering and optimization.
+### 👨‍💻 关于我 (About Me)
+- 🧠 **核心领域**: 计算机识别，深度学习、大语言模型 (LLM) 推理优化与部署。
+- 🚀 **当前项目**: 维护 [DeepSeek-R1-Local-Toolkit](https://github.com/XmasWu1225/DeepSeek-R1-Local-Toolkit) —— 本地私有化部署方案。
+- 📝 **技术积累**: 在 CSDN 记录 AI 算法演进与工程实践，坚持硬核输出。
+- 🛠️ **信条**: YOLO！You only live once！
 
 ---
 
-### 🛠️ Tech Stack & Skills
+### ✍️ 博客与技术专栏 (Blog & Articles)
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,docker,linux,cpp,git,mysql,aws,postgres" />
+  <a href="https://blog.csdn.net/weixin_46802765" target="blank">
+    <img src="https://img.shields.io/badge/CSDN-个人主页-C91B1B?style=for-the-badge&logo=csdn&logoColor=white" />
+  </a>
+  <a href="https://blog.csdn.net/weixin_46802765" target="blank">
+    <img src="https://img.shields.io/badge/技术文章-AI%20Algorithm-0084FF?style=for-the-badge" />
+  </a>
+</p>
+
+> **最新博文：** 
+> - [点击访问我的 CSDN 博客，查看更多算法与工程实战](https://blog.csdn.net/weixin_46802765)
+
+---
+
+### 🛠️ 技术栈 (Tech Stack)
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn,linux,docker,git,mysql,mongodb,redis,fastapi&perline=11" />
 </p>
 
 ---
 
-### 📊 GitHub Stats (Real-time)
+### 📊 GitHub 实时数据 (Stats)
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=XmasWu1225&show_icons=true&theme=transparent&hide_border=true&title_color=3182ce&icon_color=3182ce&text_color=ffffff&bg_color=0d1117" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=XmasWu1225&layout=compact&theme=transparent&hide_border=true&title_color=3182ce&text_color=ffffff&bg_color=0d1117" width="42%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=XmasWu1225&show_icons=true&theme=transparent&hide_border=true&title_color=00d4ff&icon_color=00d4ff&text_color=ffffff&bg_color=0d1117" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=XmasWu1225&layout=compact&theme=transparent&hide_border=true&title_color=00d4ff&text_color=ffffff&bg_color=0d1117" width="42%" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=XmasWu1225&theme=transparent&hide_border=true&stroke=00d4ff&ring=00d4ff&fire=00d4ff&currStreakLabel=00d4ff&sideNums=ffffff&sideLabels=ffffff&dates=ffffff" width="90%" />
 </p>
 
 ---
 
-### 🏆 Top Projects
-| Project | Description | Stars |
+### 🔥 核心项目推荐 (Pinned Projects)
+| 项目名称 | 功能描述 | 状态 |
 | :--- | :--- | :--- |
-| [DeepSeek-R1-Toolkit](https://github.com/XmasWu1225/DeepSeek-R1-Local-Toolkit) | One-click local deployment for DeepSeek-R1 with Pro UI. | ![Stars](https://img.shields.io/github/stars/XmasWu1225/DeepSeek-R1-Local-Toolkit?style=flat-square) |
+| [DeepSeek-R1-Local-Toolkit](https://github.com/XmasWu1225/DeepSeek-R1-Local-Toolkit) | 🏆 极速本地部署 DeepSeek-R1，支持全屏 UI 与显存优化。 | ![Stars](https://img.shields.io/github/stars/XmasWu1225/DeepSeek-R1-Local-Toolkit?style=flat-square) |
 
 ---
 
-### 📫 Connect with Me
+### 📫 保持联系 (Connect)
 <p align="left">
-<a href="你的知乎链接" target="blank"><img src="https://img.shields.io/badge/Zhihu-0084FF?style=for-the-badge&logo=zhihu&logoColor=white" /></a>
-<a href="你的LinkedIn链接" target="blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:your_email@example.com" target="blank"><img src="https://img.shields.io/badge/Email-Contact-00d4ff?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://blog.csdn.net/weixin_46802765" target="blank"><img src="https://img.shields.io/badge/CSDN-weixin__46802765-orange?style=for-the-badge" /></a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=XmasWu1225&label=Profile%20Views&color=blue&style=flat" />
+  <img src="https://komarev.com/ghpvc/?username=XmasWu1225&label=Profile%20Views&color=00d4ff&style=flat" />
 </p>
