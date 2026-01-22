@@ -6,7 +6,7 @@
 
 ### 👨‍💻 关于我 (About Me)
 - 🧠 **核心领域**: 计算机识别，深度学习、大语言模型 (LLM) 推理优化与部署。
-- 🚀 **当前项目**: 维护 [DeepSeek-R1-Local-Toolkit](https://github.com/XmasWu1225/DeepSeek-R1-Local-Toolkit) —— 本地私有化部署方案。
+- 🚀 **当前项目**: 维护 [DeepGraph-R1: Instant Local GraphRAG](https://github.com/XmasWu1225/DeepGraph-R1.git) —— 高性能知识图谱。
 - 📝 **技术积累**: 在 CSDN 记录 AI 算法演进与工程实践，坚持硬核输出。
 - 🛠️ **信条**: YOLO！You only live once！
 
@@ -49,6 +49,7 @@
 ### 🔥 核心项目推荐 (Pinned Projects)
 | 项目名称 | 功能描述 | 状态 |
 | :--- | :--- | :--- |
+| [DeepGraph-R1: Instant Local GraphRAG](https://github.com/XmasWu1225/DeepGraph-R1.git) | 🏆 即时本地知识图谱 GraphRAG。 | ![Stars](https://img.shields.io/github/stars/XmasWu1225/DeepSeek-R1-Local-Toolkit?style=flat-square) |
 | [DeepSeek-R1-Local-Toolkit](https://github.com/XmasWu1225/DeepSeek-R1-Local-Toolkit) | 🏆 极速本地部署 DeepSeek-R1，支持全屏 UI 与显存优化。 | ![Stars](https://img.shields.io/github/stars/XmasWu1225/DeepSeek-R1-Local-Toolkit?style=flat-square) |
 
 ---
