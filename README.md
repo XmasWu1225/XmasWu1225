@@ -1,14 +1,13 @@
-# 👋 Hi, I'm XmasWu1225 | AI Algorithm Engineer 🤖
+# 👋 Hi, I'm Allen Wu | AI Algorithm Engineer 🤖
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=200&section=header&text=XmasWu1225&fontSize=90" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=00d4ff&height=200&section=header&text=XmasWu1225%20AI%20Lab&fontSize=70" />
 </p>
 
 ### 👨‍💻 关于我 (About Me)
-- 🧠 **核心领域**: 计算机识别，深度学习、大语言模型 (LLM) 推理优化与部署。
-- 🚀 **当前项目**: 维护 [DeepGraph-R1: Instant Local GraphRAG](https://github.com/XmasWu1225/DeepGraph-R1.git) —— 高性能知识图谱。
+- 🧠 **核心领域**: 计算机视觉 (CV)、大语言模型 (LLM) 推理优化与知识图谱 (GraphRAG)。
 - 📝 **技术积累**: 在 CSDN 记录 AI 算法演进与工程实践，坚持硬核输出。
-- 🛠️ **信条**: YOLO！You only live once！
+- 🛠️ **信条**: **YOLO! You Only Live Once!** (Also, You Only Look Once 😉)
 
 ---
 
@@ -22,9 +21,6 @@
   </a>
 </p>
 
-> **最新博文：** 
-> - [点击访问我的 CSDN 博客，查看更多算法与工程实战](https://blog.csdn.net/weixin_46802765)
-
 ---
 
 ### 🛠️ 技术栈 (Tech Stack)
@@ -34,23 +30,27 @@
 
 ---
 
-### 📊 GitHub 实时数据 (Stats)
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=XmasWu1225&show_icons=true&theme=transparent&hide_border=true&title_color=00d4ff&icon_color=00d4ff&text_color=ffffff&bg_color=0d1117" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=XmasWu1225&layout=compact&theme=transparent&hide_border=true&title_color=00d4ff&text_color=ffffff&bg_color=0d1117" width="42%" />
-</p>
+## 🔥 核心项目推荐 (Featured Projects)
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=XmasWu1225&theme=transparent&hide_border=true&stroke=00d4ff&ring=00d4ff&fire=00d4ff&currStreakLabel=00d4ff&sideNums=ffffff&sideLabels=ffffff&dates=ffffff" width="90%" />
-</p>
+### 🛡️ 工业安全 AI 套件 (Industrial AI Safety)
+| 项目名称 | 功能描述 | 核心技术 | 状态 |
+| :--- | :--- | :--- | :--- |
+| [**Fire-Sense-Pro**](https://github.com/XmasWu1225/Fire-Sense-Pro) | 🔥 工业级烟火检测，5重复合规则抑制误报。 | RT-DETR, HSV, Heuristics | ![Stars](https://img.shields.io/github/stars/XmasWu1225/Fire-Sense-Pro?style=flat-square) |
+| [**Fall-Guard-Pro**](https://github.com/XmasWu1225/Industrial-Dual-Stage-Fall-Detection) | 🛡️ 双阶段时空验证摔倒检测系统。 | RT-DETR, YOLO-Pose, IoU | ![Stars](https://img.shields.io/github/stars/XmasWu1225/Industrial-Dual-Stage-Fall-Detection?style=flat-square) |
+
+### 🧠 LLM 生态与知识增强 (LLM Ecosystem)
+| 项目名称 | 功能描述 | 核心技术 | 状态 |
+| :--- | :--- | :--- | :--- |
+| [**DeepGraph-R1**](https://github.com/XmasWu1225/DeepGraph-R1) | 🕸️ 基于 DeepSeek-R1 的即时本地知识图谱。 | DeepSeek-R1, NetworkX | ![Stars](https://img.shields.io/github/stars/XmasWu1225/DeepGraph-R1?style=flat-square) |
+| [**DeepSeek-Toolkit**](https://github.com/XmasWu1225/DeepSeek-R1-Local-Toolkit) | 🚀 全屏 UI 与显存优化部署工具箱。 | Gradio, Ollama API | ![Stars](https://img.shields.io/github/stars/XmasWu1225/DeepSeek-R1-Local-Toolkit?style=flat-square) |
 
 ---
 
-### 🔥 核心项目推荐 (Pinned Projects)
-| 项目名称 | 功能描述 | 状态 |
-| :--- | :--- | :--- |
-| [DeepGraph-R1: Instant Local GraphRAG](https://github.com/XmasWu1225/DeepGraph-R1.git) | 🏆 即时本地知识图谱 GraphRAG。 | ![Stars](https://img.shields.io/github/stars/XmasWu1225/DeepSeek-R1-Local-Toolkit?style=flat-square) |
-| [DeepSeek-R1-Local-Toolkit](https://github.com/XmasWu1225/DeepSeek-R1-Local-Toolkit) | 🏆 极速本地部署 DeepSeek-R1，支持全屏 UI 与显存优化。 | ![Stars](https://img.shields.io/github/stars/XmasWu1225/DeepSeek-R1-Local-Toolkit?style=flat-square) |
+### 📊 GitHub 实时数据 (Stats)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=XmasWu1225&show_icons=true&theme=transparent&hide_border=true&title_color=00d4ff&icon_color=00d4ff&text_color=ffffff&bg_color=0d1117" width="48%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=XmasWu1225&theme=transparent&hide_border=true&stroke=00d4ff&ring=00d4ff&fire=00d4ff&currStreakLabel=00d4ff&sideNums=ffffff&sideLabels=ffffff&dates=ffffff" width="48%" />
+</p>
 
 ---
 
