@@ -37,6 +37,7 @@
 | :--- | :--- | :--- | :--- |
 | [**Fire-Sense-Pro**](https://github.com/XmasWu1225/Fire-Sense-Pro) | 🔥 工业级烟火检测，5重复合规则抑制误报。 | RT-DETR, HSV, Heuristics | ![Stars](https://img.shields.io/github/stars/XmasWu1225/Fire-Sense-Pro?style=flat-square) |
 | [**Fall-Guard-Pro**](https://github.com/XmasWu1225/Industrial-Dual-Stage-Fall-Detection) | 🛡️ 双阶段时空验证摔倒检测系统。 | RT-DETR, YOLO-Pose, IoU | ![Stars](https://img.shields.io/github/stars/XmasWu1225/Industrial-Dual-Stage-Fall-Detection?style=flat-square) |
+| [**Smoke-Sense-Pro**](https://github.com/XmasWu1225/Smoke-Sense-Pro) | 🌪️ Smoke-Sense-Pro：三阶段时间烟雾探测 | RT-DETR, IoU | ![Stars](https://img.shields.io/github/stars/XmasWu1225/Smoke-Sense-Pro?style=flat-square) |
 
 ### 🧠 LLM 生态与知识增强 (LLM Ecosystem)
 | 项目名称 | 功能描述 | 核心技术 | 状态 |
