@@ -35,36 +35,37 @@
 
 ### 🚀 MCP & LLM 生态 (Latest)
 
-| 项目名称 | 功能描述 | 核心技术 | 状态 |
-|---------|---------|---------|------|
-| [**mcp-trending-hub**](https://github.com/XmasWu1225/mcp-trending-hub) | 🔥 MCP服务器聚合30+热门新闻源 | MCP, FastMCP, Python | ![Stars](https://img.shields.io/github/stars/XmasWu1225/mcp-trending-hub?style=flat-square) |
-| [**DeepGraph-R1**](https://github.com/XmasWu1225/DeepGraph-R1) | 🕸️ 基于DeepSeek-R1的即时本地知识图谱 | DeepSeek-R1, NetworkX | ![Stars](https://img.shields.io/github/stars/XmasWu1225/DeepGraph-R1?style=flat-square) |
-| [**DeepSeek-Toolkit**](https://github.com/XmasWu1225/DeepSeek-R1-Local-Toolkit) | 🚀 全屏UI与显存优化部署工具箱 | Gradio, Ollama API | ![Stars](https://img.shields.io/github/stars/XmasWu1225/DeepSeek-R1-Local-Toolkit?style=flat-square) |
+| 项目名称 | 功能描述 | 核心技术 |
+|---------|---------|---------|
+| [**mcp-trending-hub**](https://github.com/XmasWu1225/mcp-trending-hub) | 🔥 MCP服务器聚合30+热门新闻源 | MCP, FastMCP |
+| [**DeepGraph-R1**](https://github.com/XmasWu1225/DeepGraph-R1) | 🕸️ 基于DeepSeek-R1的即时本地知识图谱 | DeepSeek-R1, NetworkX |
+| [**DeepSeek-Toolkit**](https://github.com/XmasWu1225/DeepSeek-R1-Local-Toolkit) | 🚀 全屏UI与显存优化部署工具箱 | Gradio, Ollama |
 
 ### 🛡️ 工业安全 AI 套件 (Industrial AI Safety)
 
-| 项目名称 | 功能描述 | 核心技术 | 状态 |
-|---------|---------|---------|------|
-| [**Fire-Sense-Pro**](https://github.com/XmasWu1225/Fire-Sense-Pro) | 🔥 工业级烟火检测，5重复合规则抑制误报 | RT-DETR, HSV, Heuristics | ![Stars](https://img.shields.io/github/stars/XmasWu1225/Fire-Sense-Pro?style=flat-square) |
-| [**Fall-Guard-Pro**](https://github.com/XmasWu1225/Industrial-Dual-Stage-Fall-Detection) | 🛡️ 双阶段时空验证摔倒检测系统 | RT-DETR, YOLO-Pose, IoU | ![Stars](https://img.shields.io/github/stars/XmasWu1225/Industrial-Dual-Stage-Fall-Detection?style=flat-square) |
-| [**Smoke-Sense-Pro**](https://github.com/XmasWu1225/Smoke-Sense-Pro) | 🌪️ 三阶段时间烟雾探测 | RT-DETR, IoU | ![Stars](https://img.shields.io/github/stars/XmasWu1225/Smoke-Sense-Pro?style=flat-square) |
+| 项目名称 | 功能描述 | 核心技术 |
+|---------|---------|---------|
+| [**Fire-Sense-Pro**](https://github.com/XmasWu1225/Fire-Sense-Pro) | 🔥 工业级烟火检测，5重复合规则抑制误报 | RT-DETR, HSV |
+| [**Fall-Guard-Pro**](https://github.com/XmasWu1225/Industrial-Dual-Stage-Fall-Detection) | 🛡️ 双阶段时空验证摔倒检测系统 | RT-DETR, YOLO-Pose |
+| [**Smoke-Sense-Pro**](https://github.com/XmasWu1225/Smoke-Sense-Pro) | 🌪️ 三阶段时间烟雾探测 | RT-DETR, IoU |
+| [**Realtime-Camera-Fall-Detection**](https://github.com/XmasWu1225/Realtime-Camera-Fall-Detection) | 📹 实时摄像头摔倒检测 | YOLO, OpenCV |
 
 ### 👁️ 计算机视觉 (Computer Vision)
 
-| 项目名称 | 功能描述 | 核心技术 | 状态 |
-|---------|---------|---------|------|
-| [**portrait-seg-yolov5**](https://github.com/XmasWu1225/portrait-seg-yolov5) | 🧑 人像分割与背景替换 | YOLOv5-Seg | ![Stars](https://img.shields.io/github/stars/XmasWu1225/portrait-seg-yolov5?style=flat-square) |
-| [**whiteboard-detector**](https://github.com/XmasWu1225/whiteboard-detector) | 📋 白板检测系统 | YOLOv5 | ![Stars](https://img.shields.io/github/stars/XmasWu1225/whiteboard-detector?style=flat-square) |
-| [**face-recognition**](https://github.com/XmasWu1225/face-recognition) | 📸 高性能人脸识别框架 (MS1MV2训练) | PyTorch, ONNX Runtime | ![Stars](https://img.shields.io/github/stars/XmasWu1225/face-recognition?style=flat-square) |
-| [**face-reidentification**](https://github.com/XmasWu1225/face-reidentification) | 👤 人脸重识别 | FAISS, ArcFace, SCRFD | ![Stars](https://img.shields.io/github/stars/XmasWu1225/face-reidentification?style=flat-square) |
-| [**gaze-estimation**](https://github.com/XmasWu1225/gaze-estimation) | 👀 实时视线估计 | ResNet, MobileNet, ONNX | ![Stars](https://img.shields.io/github/stars/XmasWu1225/gaze-estimation?style=flat-square) |
+| 项目名称 | 功能描述 | 核心技术 |
+|---------|---------|---------|
+| [**portrait-seg-yolov5**](https://github.com/XmasWu1225/portrait-seg-yolov5) | 🧑 人像分割与背景替换 | YOLOv5-Seg |
+| [**whiteboard-detector**](https://github.com/XmasWu1225/whiteboard-detector) | 📋 白板检测系统 | YOLOv5 |
+| [**Face_Recognition-Using-FastAPI**](https://github.com/XmasWu1225/Face_Recognition-Using-FastAPI) | 📸 基于FastAPI的人脸识别服务 | FastAPI, Face Recognition |
 
-### 🎤 语音与工具 (Voice & Tools)
+### 🎤 语音与创意工具 (Voice & Creative)
 
-| 项目名称 | 功能描述 | 核心技术 | 状态 |
-|---------|---------|---------|------|
-| [**sherpa-onnx-voice-wake**](https://github.com/XmasWu1225/sherpa-onnx-voice-wake) | 🎤 语音唤醒与识别工具 | Sherpa-ONNX | ![Stars](https://img.shields.io/github/stars/XmasWu1225/sherpa-onnx-voice-wake?style=flat-square) |
-| [**Gesture-Fireworks**](https://github.com/XmasWu1225/Gesture-Fireworks) | 🎆 手势烟花特效 | TypeScript | ![Stars](https://img.shields.io/github/stars/XmasWu1225/Gesture-Fireworks?style=flat-square) |
+| 项目名称 | 功能描述 | 核心技术 |
+|---------|---------|---------|
+| [**sherpa-onnx-voice-wake**](https://github.com/XmasWu1225/sherpa-onnx-voice-wake) | 🎤 语音唤醒与识别工具 | Sherpa-ONNX |
+| [**Gesture-Fireworks**](https://github.com/XmasWu1225/Gesture-Fireworks) | 🎆 手势烟花特效 | TypeScript |
+| [**Apple-pencil-Finder**](https://github.com/XmasWu1225/Apple-pencil-Finder) | ✏️ 从sysdiagnose定位Apple Pencil | TypeScript |
+| [**fraud_detection**](https://github.com/XmasWu1225/fraud_detection) | 🔍 欺诈检测模型 | Python, ML |
 
 ---
 
