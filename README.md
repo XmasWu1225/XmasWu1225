@@ -33,14 +33,6 @@
 
 ## 🔥 核心项目推荐 (Featured Projects)
 
-### 🚀 MCP & LLM 生态 (Latest)
-
-| 项目名称 | 功能描述 | 核心技术 |
-|---------|---------|---------|
-| [**mcp-trending-hub**](https://github.com/XmasWu1225/mcp-trending-hub) | 🔥 MCP服务器聚合30+热门新闻源 | MCP, FastMCP |
-| [**DeepGraph-R1**](https://github.com/XmasWu1225/DeepGraph-R1) | 🕸️ 基于DeepSeek-R1的即时本地知识图谱 | DeepSeek-R1, NetworkX |
-| [**DeepSeek-Toolkit**](https://github.com/XmasWu1225/DeepSeek-R1-Local-Toolkit) | 🚀 全屏UI与显存优化部署工具箱 | Gradio, Ollama |
-
 ### 🛡️ 工业安全 AI 套件 (Industrial AI Safety)
 
 | 项目名称 | 功能描述 | 核心技术 |
@@ -66,6 +58,14 @@
 | [**Gesture-Fireworks**](https://github.com/XmasWu1225/Gesture-Fireworks) | 🎆 手势烟花特效 | TypeScript |
 | [**Apple-pencil-Finder**](https://github.com/XmasWu1225/Apple-pencil-Finder) | ✏️ 从sysdiagnose定位Apple Pencil | TypeScript |
 | [**fraud_detection**](https://github.com/XmasWu1225/fraud_detection) | 🔍 欺诈检测模型 | Python, ML |
+
+### 🚀 MCP & LLM 生态 (Latest)
+
+| 项目名称 | 功能描述 | 核心技术 |
+|---------|---------|---------|
+| [**mcp-trending-hub**](https://github.com/XmasWu1225/mcp-trending-hub) | 🔥 MCP服务器聚合30+热门新闻源 | MCP, FastMCP |
+| [**DeepGraph-R1**](https://github.com/XmasWu1225/DeepGraph-R1) | 🕸️ 基于DeepSeek-R1的即时本地知识图谱 | DeepSeek-R1, NetworkX |
+| [**DeepSeek-Toolkit**](https://github.com/XmasWu1225/DeepSeek-R1-Local-Toolkit) | 🚀 全屏UI与显存优化部署工具箱 | Gradio, Ollama |
 
 ---
 
